@@ -1,0 +1,11 @@
+# Binary files - no line ending conversion
+*.parquet binary
+*.csv.gz binary
+*.csv.xz binary
+*.gz binary
+*.xz binary
+*.rds binary
+*.RData binary
+*.png binary
+*.jpg binary
+*.pdf binary
